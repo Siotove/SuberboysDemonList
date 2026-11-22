@@ -42501,5 +42501,265 @@
         "to": 53
       }
     ]
+  },
+  {
+    "date": "2026-11-22T15:14:34.000Z",
+    "commit": "4e6d5bd087d973bf475a5182e10d16fd5907f676",
+    "added": [
+      "CrimsonCircles"
+    ],
+    "removed": [],
+    "moved": [
+      {
+        "level": "scarletcircles",
+        "from": 4,
+        "to": 5
+      },
+      {
+        "level": "SocietyButNo3",
+        "from": 5,
+        "to": 6
+      },
+      {
+        "level": "NGWave",
+        "from": 6,
+        "to": 7
+      },
+      {
+        "level": "SuberRageStage",
+        "from": 7,
+        "to": 8
+      },
+      {
+        "level": "PolychromaticalII",
+        "from": 8,
+        "to": 9
+      },
+      {
+        "level": "Sandic",
+        "from": 9,
+        "to": 10
+      },
+      {
+        "level": "CS2",
+        "from": 10,
+        "to": 11
+      },
+      {
+        "level": "Shadow",
+        "from": 11,
+        "to": 12
+      },
+      {
+        "level": "USadaclysm",
+        "from": 12,
+        "to": 13
+      },
+      {
+        "level": "Test68",
+        "from": 13,
+        "to": 14
+      },
+      {
+        "level": "Hypermarine",
+        "from": 14,
+        "to": 15
+      },
+      {
+        "level": "Polychromatical",
+        "from": 15,
+        "to": 16
+      },
+      {
+        "level": "Sadaclysm",
+        "from": 16,
+        "to": 17
+      },
+      {
+        "level": "AinaPoni",
+        "from": 17,
+        "to": 18
+      },
+      {
+        "level": "originallevel2",
+        "from": 18,
+        "to": 19
+      },
+      {
+        "level": "MilestoneIII",
+        "from": 19,
+        "to": 20
+      },
+      {
+        "level": "Unnamed5",
+        "from": 20,
+        "to": 21
+      },
+      {
+        "level": "MilestoneII",
+        "from": 21,
+        "to": 22
+      },
+      {
+        "level": "Thermo",
+        "from": 22,
+        "to": 23
+      },
+      {
+        "level": "Acheroneasy",
+        "from": 23,
+        "to": 24
+      },
+      {
+        "level": "Spookweiner",
+        "from": 24,
+        "to": 25
+      },
+      {
+        "level": "Ultramarine",
+        "from": 25,
+        "to": 26
+      },
+      {
+        "level": "Trytohide",
+        "from": 26,
+        "to": 27
+      },
+      {
+        "level": "TungTung",
+        "from": 27,
+        "to": 28
+      },
+      {
+        "level": "10001layout",
+        "from": 28,
+        "to": 29
+      },
+      {
+        "level": "blu3sh4dow",
+        "from": 29,
+        "to": 30
+      },
+      {
+        "level": "AinaPoniII",
+        "from": 30,
+        "to": 31
+      },
+      {
+        "level": "Fates",
+        "from": 31,
+        "to": 32
+      },
+      {
+        "level": "Dashgs",
+        "from": 32,
+        "to": 33
+      },
+      {
+        "level": "Application",
+        "from": 33,
+        "to": 34
+      },
+      {
+        "level": "Thunderzone",
+        "from": 34,
+        "to": 35
+      },
+      {
+        "level": "Gaopownpunches",
+        "from": 35,
+        "to": 36
+      },
+      {
+        "level": "Ninefiveone",
+        "from": 36,
+        "to": 37
+      },
+      {
+        "level": "WinterWonder",
+        "from": 37,
+        "to": 38
+      },
+      {
+        "level": "Massacre",
+        "from": 38,
+        "to": 39
+      },
+      {
+        "level": "SSS",
+        "from": 39,
+        "to": 40
+      },
+      {
+        "level": "glitter",
+        "from": 40,
+        "to": 41
+      },
+      {
+        "level": "MilestoneI",
+        "from": 41,
+        "to": 42
+      },
+      {
+        "level": "Wobblytooth",
+        "from": 42,
+        "to": 43
+      },
+      {
+        "level": "Steak",
+        "from": 43,
+        "to": 44
+      },
+      {
+        "level": "Casher",
+        "from": 44,
+        "to": 45
+      },
+      {
+        "level": "noobvprovdillest",
+        "from": 45,
+        "to": 46
+      },
+      {
+        "level": "ricochetlovelayout",
+        "from": 46,
+        "to": 47
+      },
+      {
+        "level": "Getbetter",
+        "from": 47,
+        "to": 48
+      },
+      {
+        "level": "Greaterdepthility",
+        "from": 48,
+        "to": 49
+      },
+      {
+        "level": "22",
+        "from": 49,
+        "to": 50
+      },
+      {
+        "level": "Eternity",
+        "from": 50,
+        "to": 51
+      },
+      {
+        "level": "JustifyableSwift",
+        "from": 51,
+        "to": 52
+      },
+      {
+        "level": "Khrome",
+        "from": 52,
+        "to": 53
+      },
+      {
+        "level": "cu",
+        "from": 53,
+        "to": 54
+      }
+    ]
   }
 ]
