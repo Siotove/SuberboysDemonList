@@ -43169,5 +43169,311 @@
         "to": 69
       }
     ]
+  },
+  {
+    "date": "2026-12-13T19:04:19.000Z",
+    "commit": "63422a5253dd0f29702e68061221b2cb4d5f7197",
+    "added": [
+      "collablayout",
+      "exlusi"
+    ],
+    "removed": [],
+    "moved": [
+      {
+        "level": "CS2",
+        "from": 11,
+        "to": 12
+      },
+      {
+        "level": "Shadow",
+        "from": 12,
+        "to": 13
+      },
+      {
+        "level": "USadaclysm",
+        "from": 13,
+        "to": 14
+      },
+      {
+        "level": "Test68",
+        "from": 14,
+        "to": 15
+      },
+      {
+        "level": "Hypermarine",
+        "from": 15,
+        "to": 16
+      },
+      {
+        "level": "Polychromatical",
+        "from": 16,
+        "to": 17
+      },
+      {
+        "level": "Sadaclysm",
+        "from": 17,
+        "to": 18
+      },
+      {
+        "level": "darlingcircleslayout",
+        "from": 18,
+        "to": 19
+      },
+      {
+        "level": "funkuniverso",
+        "from": 19,
+        "to": 20
+      },
+      {
+        "level": "AinaPoni",
+        "from": 20,
+        "to": 21
+      },
+      {
+        "level": "originallevel2",
+        "from": 21,
+        "to": 22
+      },
+      {
+        "level": "MilestoneIII",
+        "from": 22,
+        "to": 23
+      },
+      {
+        "level": "Unnamed5",
+        "from": 23,
+        "to": 24
+      },
+      {
+        "level": "lilchallenge",
+        "from": 24,
+        "to": 25
+      },
+      {
+        "level": "blastprocessingminiwave",
+        "from": 25,
+        "to": 26
+      },
+      {
+        "level": "MilestoneII",
+        "from": 26,
+        "to": 27
+      },
+      {
+        "level": "Thermo",
+        "from": 27,
+        "to": 28
+      },
+      {
+        "level": "Acheroneasy",
+        "from": 28,
+        "to": 29
+      },
+      {
+        "level": "buffandcash",
+        "from": 29,
+        "to": 30
+      },
+      {
+        "level": "Spookweiner",
+        "from": 30,
+        "to": 31
+      },
+      {
+        "level": "purgatori",
+        "from": 31,
+        "to": 32
+      },
+      {
+        "level": "toxicshowdownpart1",
+        "from": 32,
+        "to": 33
+      },
+      {
+        "level": "Ultramarine",
+        "from": 33,
+        "to": 34
+      },
+      {
+        "level": "resonatingrace",
+        "from": 34,
+        "to": 35
+      },
+      {
+        "level": "Trytohide",
+        "from": 35,
+        "to": 36
+      },
+      {
+        "level": "TungTung",
+        "from": 36,
+        "to": 37
+      },
+      {
+        "level": "justsimm",
+        "from": 37,
+        "to": 38
+      },
+      {
+        "level": "10001layout",
+        "from": 38,
+        "to": 39
+      },
+      {
+        "level": "tallyho",
+        "from": 39,
+        "to": 40
+      },
+      {
+        "level": "blu3sh4dow",
+        "from": 40,
+        "to": 41
+      },
+      {
+        "level": "AinaPoniII",
+        "from": 41,
+        "to": 42
+      },
+      {
+        "level": "Fates",
+        "from": 42,
+        "to": 43
+      },
+      {
+        "level": "Dashgs",
+        "from": 43,
+        "to": 44
+      },
+      {
+        "level": "Application",
+        "from": 44,
+        "to": 45
+      },
+      {
+        "level": "memory",
+        "from": 45,
+        "to": 46
+      },
+      {
+        "level": "Thunderzone",
+        "from": 46,
+        "to": 47
+      },
+      {
+        "level": "Gaopownpunches",
+        "from": 47,
+        "to": 48
+      },
+      {
+        "level": "Ninefiveone",
+        "from": 48,
+        "to": 50
+      },
+      {
+        "level": "WinterWonder",
+        "from": 49,
+        "to": 51
+      },
+      {
+        "level": "Massacre",
+        "from": 50,
+        "to": 52
+      },
+      {
+        "level": "SSS",
+        "from": 51,
+        "to": 53
+      },
+      {
+        "level": "glitter",
+        "from": 52,
+        "to": 54
+      },
+      {
+        "level": "zoomout",
+        "from": 53,
+        "to": 55
+      },
+      {
+        "level": "scarylevel",
+        "from": 54,
+        "to": 56
+      },
+      {
+        "level": "MilestoneI",
+        "from": 55,
+        "to": 57
+      },
+      {
+        "level": "Wobblytooth",
+        "from": 56,
+        "to": 58
+      },
+      {
+        "level": "Steak",
+        "from": 57,
+        "to": 59
+      },
+      {
+        "level": "spamchallenge1",
+        "from": 58,
+        "to": 60
+      },
+      {
+        "level": "Casher",
+        "from": 59,
+        "to": 61
+      },
+      {
+        "level": "noobvprovdillest",
+        "from": 60,
+        "to": 62
+      },
+      {
+        "level": "ricochetlovelayout",
+        "from": 61,
+        "to": 63
+      },
+      {
+        "level": "Getbetter",
+        "from": 62,
+        "to": 64
+      },
+      {
+        "level": "Greaterdepthility",
+        "from": 63,
+        "to": 65
+      },
+      {
+        "level": "22",
+        "from": 64,
+        "to": 66
+      },
+      {
+        "level": "Eternity",
+        "from": 65,
+        "to": 67
+      },
+      {
+        "level": "JustifyableSwift",
+        "from": 66,
+        "to": 68
+      },
+      {
+        "level": "Khrome",
+        "from": 67,
+        "to": 69
+      },
+      {
+        "level": "cu",
+        "from": 68,
+        "to": 70
+      },
+      {
+        "level": "thevolcano",
+        "from": 69,
+        "to": 71
+      }
+    ]
   }
 ]
